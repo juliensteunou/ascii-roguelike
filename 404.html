@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page introuvable | Les Profondeurs Oubliees</title>
+    <meta
+      name="description"
+      content="La page demandee est introuvable. Retournez vers le support ou la page d'accueil."
+    />
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="not-found">
+    <div class="noise" aria-hidden="true"></div>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <a class="brand" href="/">
+            <span class="brand-mark">+</span>
+            <span class="brand-name" data-config="projectName">Les Profondeurs Oubliees</span>
+          </a>
+          <div class="topbar-links">
+            <a href="/">Accueil</a>
+            <a href="/support/">Support</a>
+            <a href="/privacy/">Confidentialite</a>
+          </div>
+        </nav>
+
+        <section class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Erreur 404</p>
+            <h1>Cette page n'existe pas ou plus.</h1>
+            <p class="lede">
+              Le lien suivi est peut-etre incomplet, obsolete ou mal saisi.
+              Vous pouvez revenir a l'accueil ou contacter le support.
+            </p>
+            <div class="cta-row">
+              <a class="button button-primary" href="/">Retour a l'accueil</a>
+              <a class="button button-secondary" href="/support/">Contacter le support</a>
+            </div>
+          </div>
+
+          <aside class="hero-card">
+            <div class="panel-header">
+              <span>Navigation utile</span>
+              <span>Disponible</span>
+            </div>
+            <div class="status-grid">
+              <article class="status-panel">
+                <span class="status-label">Support</span>
+                <strong data-config="supportEmail">jsteunou+asciiroguelikesupport@gmail.com</strong>
+                <p>
+                  Utilisez cette adresse si vous cherchez une information absente
+                  du site ou un lien corrige.
+                </p>
+              </article>
+              <article class="status-panel">
+                <span class="status-label">Pages en ligne</span>
+                <strong>Accueil, support, confidentialite</strong>
+                <p>
+                  Les pages principales restent accessibles depuis la navigation
+                  ci-dessus.
+                </p>
+              </article>
+            </div>
+          </aside>
+        </section>
+      </header>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
